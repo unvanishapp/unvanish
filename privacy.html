@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unvanish — Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 2.5rem 1.25rem 4rem;
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #1a1a1a; background: #fafafa;
+      max-width: 760px; margin-inline: auto;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e8e8e8; background: #161616; }
+      a { color: #7db4ff; }
+      .brand { color: #fff; }
+      .card { background: #1e1e1e; border-color: #2c2c2c; }
+      code { background: #2a2a2a; }
+    }
+    .brand { font-size: 1.9rem; font-weight: 700; letter-spacing: -0.02em; color: #111; }
+    .lock { font-size: 1.6rem; }
+    .eyebrow { color: #888; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; margin-top: 0.25rem; }
+    h1 { font-size: 1.4rem; margin: 2.2rem 0 0.5rem; }
+    h2 { font-size: 1.1rem; margin: 2rem 0 0.4rem; }
+    p, li { color: inherit; }
+    a { color: #1a66ff; }
+    code { background: #ececec; padding: 0.1em 0.35em; border-radius: 4px; font-size: 0.9em; }
+    .card {
+      border: 1px solid #e4e4e4; background: #fff; border-radius: 12px;
+      padding: 1rem 1.25rem; margin: 1rem 0;
+    }
+    .tldr { font-size: 1.05rem; }
+    ul { padding-left: 1.25rem; }
+    li { margin: 0.3rem 0; }
+    footer { margin-top: 3rem; color: #888; font-size: 0.85rem; }
+    hr { border: none; border-top: 1px solid #e0e0e0; margin: 2.5rem 0; }
+  </style>
+</head>
+<body>
+
+  <div><span class="lock">🔒</span> <span class="brand">Unvanish</span></div>
+  <div class="eyebrow">Privacy Policy</div>
+  <p style="color:#888; margin-top:0.5rem;">Last updated: 26 June 2026</p>
+
+  <div class="card tldr">
+    <strong>The short version:</strong> Unvanish saves your bookmarked content on <em>your</em> device.
+    Your saved items never leave your computer. We don't have a server for your data, we don't run
+    analytics or ads, and we never sell your information. The only things that ever leave your device
+    are the narrow, necessary requests described below — and never the contents of your vault.
+  </div>
+
+  <h1>What Unvanish does</h1>
+  <p>
+    Unvanish is a Chrome extension that keeps a private, searchable archive of the posts, videos, and
+    bookmarks you save on YouTube, Instagram, Twitter/X, and Reddit — so they're still findable even if
+    the original is later deleted. It stores <strong>metadata only</strong> (titles, links, thumbnails,
+    authors, dates), not the underlying media files.
+  </p>
+
+  <h2>What is stored, and where</h2>
+  <p>
+    Everything Unvanish saves is stored locally in your browser's <code>IndexedDB</code>, on your own
+    device. There is no Unvanish account and no Unvanish server that receives your saved content. For
+    each saved item we may store:
+  </p>
+  <ul>
+    <li>Title, description / caption, and post text</li>
+    <li>Author / channel / subreddit name</li>
+    <li>The original link (URL) to the post</li>
+    <li>A thumbnail image URL (and a small cached thumbnail)</li>
+    <li>The date you saved it and which platform / playlist / collection it came from</li>
+  </ul>
+
+  <h2>What we do <em>not</em> collect</h2>
+  <ul>
+    <li><strong>No passwords or credentials.</strong> Unvanish never sees your logins. YouTube access uses Google's official sign-in (OAuth).</li>
+    <li><strong>No media files.</strong> No videos, audio, or full-resolution images are downloaded.</li>
+    <li><strong>No browsing history.</strong> Unvanish only reads the pages needed to capture the saves you choose to keep on the four supported platforms.</li>
+    <li><strong>No analytics, tracking, advertising, or data sales.</strong> Ever.</li>
+  </ul>
+
+  <hr />
+
+  <h1>The only times data leaves your device</h1>
+  <p>Unvanish makes a small number of outbound requests, strictly to provide the features you use. None of them include the contents of your vault.</p>
+
+  <h2>1. YouTube (Google API Services)</h2>
+  <p>
+    To import the videos and playlists you've saved on YouTube (including Watch Later), Unvanish uses the
+    <strong>YouTube Data API</strong> via Google's official OAuth sign-in, with read-only permission.
+    Unvanish only reads your saved/playlist video metadata; it never posts, changes, or deletes anything
+    on your YouTube account. The retrieved metadata is stored locally on your device, as above.
+  </p>
+  <p>
+    By using this feature you agree to the
+    <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms of Service</a>.
+    Google's handling of your data is described in the
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.
+    You can review or revoke Unvanish's access to your Google account at any time at
+    <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.
+  </p>
+  <p>
+    <strong>Limited Use:</strong> Unvanish's use of information received from Google APIs adheres to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
+    including its Limited Use requirements. Data obtained from Google APIs is used only to provide the
+    archiving features within the extension, is stored on your device, and is never transferred to others
+    except as required to operate the feature, never used for advertising, and never sold.
+  </p>
+
+  <h2>2. Thumbnail images</h2>
+  <p>
+    To show previews, Unvanish loads thumbnail images directly from the platforms' content servers
+    (e.g. YouTube, Instagram, Twitter/X, and Reddit image CDNs). These are ordinary image requests, the
+    same as a browser loading a picture on a web page.
+  </p>
+
+  <h2>3. Archive recovery (Internet Archive)</h2>
+  <p>
+    When you use the "check if deleted" or recovery feature, Unvanish asks the
+    <a href="https://archive.org" target="_blank" rel="noopener">Internet Archive (Wayback Machine)</a>
+    whether a saved post's URL has an archived copy. This sends only that post's public URL to
+    archive.org. This happens only when you trigger the feature.
+  </p>
+
+  <h2>4. License verification (Lemon Squeezy)</h2>
+  <p>
+    Unvanish Pro is sold through <a href="https://www.lemonsqueezy.com" target="_blank" rel="noopener">Lemon Squeezy</a>,
+    our payment provider and Merchant of Record. If you purchase Pro and activate a license, Unvanish sends
+    <strong>only your license key</strong> to Lemon Squeezy to confirm it is valid. No vault data, saved
+    items, or personal metadata are included in this check. Payment and billing details are handled by
+    Lemon Squeezy under their
+    <a href="https://www.lemonsqueezy.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>;
+    Unvanish never receives or stores your card information.
+  </p>
+
+  <hr />
+
+  <h1>Your control over your data</h1>
+  <ul>
+    <li><strong>Export anytime.</strong> You can export your entire vault to a JSON file at any time — this works even without Pro.</li>
+    <li><strong>Delete anytime.</strong> Removing an item, clearing the extension's site data, or uninstalling Unvanish permanently erases the stored data from your device. Because the data lives only on your device, uninstalling fully deletes it.</li>
+    <li><strong>No account to close.</strong> There is no Unvanish account or server-side profile, so there is nothing for us to delete on our end.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>Unvanish is not directed to children under 13 and does not knowingly collect data from them.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>
+    If this policy changes materially, we'll update the date above and the version published here. Continued
+    use after an update means you accept the revised policy.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    Questions about privacy? Email <a href="mailto:unvanishsupport@gmail.com">unvanishsupport@gmail.com</a>.
+  </p>
+
+  <footer>
+    © 2026 Unvanish. Your saves, kept safe — on your device.
+  </footer>
+
+</body>
+</html>
